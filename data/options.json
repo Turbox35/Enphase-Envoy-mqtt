@@ -10,6 +10,9 @@
   "ENVOY_USE_HTTPS": false,
   "USE_FREEDS": false,
   "MQTT_TOPIC": "envoy/json",
+  "USE_DISCOVERY": false,
+  "DISCOVERY_TOPIC": "homeassistant",
+  "RETAIN_DISCOVERY": false,
   "DEBUG": false,
   "BATTERY_INSTALLED": false
   }

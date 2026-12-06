@@ -1,6 +1,6 @@
 name: "Stream mqtt from Enphase Envoy"
 description: "Converts Envoy Json to mqtt - V5, v7 and v8 with batteries"
-version: "1.0.26"
+version: "1.0.26-discovery"
 slug: "envoy_to_mqtt_json"
 init: false
 arch:
@@ -19,6 +19,9 @@ options:
   ENVOY_USE_HTTPS: false
   USE_FREEDS: false
   BATTERY_INSTALLED: false
+  USE_DISCOVERY: false
+  DISCOVERY_TOPIC: homeassistant
+  RETAIN_DISCOVERY: false
   DEBUG: false
   # POLL_INTERVAL and RETRY_DELAY are optional. 
   # Leave blank to use the script's default values.
@@ -38,6 +41,9 @@ schema:
   ENVOY_USER_PASS: password?
   USE_FREEDS: bool
   BATTERY_INSTALLED: bool
+  USE_DISCOVERY: bool
+  DISCOVERY_TOPIC: str
+  RETAIN_DISCOVERY: bool
   DEBUG: bool
   POLL_INTERVAL: float?
   RETRY_DELAY: float?  
