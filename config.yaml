@@ -1,7 +1,7 @@
 name: "Stream mqtt from Enphase Envoy"
 description: "Converts Envoy Json to mqtt - V5, v7 and v8 with batteries"
 version: "1.0.26-discovery"
-slug: "envoy_to_mqtt_json"
+slug: "envoy_to_mqtt"
 init: false
 arch:
   - aarch64
