@@ -2,7 +2,7 @@ FROM ghcr.io/home-assistant/base:latest
 
 # Install requirements for add-on
 
-RUN apk add --no-cache python3 py3-requests py3-pip py3-paho-mqtt py3-pyyaml
+RUN apk add --no-cache python3 py3-requests py3-pip py3-paho-mqtt py3-yaml
 
 # Copy data for add-on
 COPY run.sh /
